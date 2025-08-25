@@ -1,0 +1,97 @@
+/* Main Page */
+.qr-page {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 20px;
+  gap: 20px;
+  background-color: #f8f9fa;
+}
+
+/* QR Card - Horizontal Layout */
+.qr-card {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 25px;
+  background: #fff;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  width: fit-content;
+  min-width: 400px;
+}
+
+/* Left Side - QR Code */
+.qr-left {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Right Side - Brand Info */
+.qr-right {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  max-width: 200px;
+}
+
+.qr-right .brand {
+  font-size: 20px;
+  font-weight: bold;
+  color: #222;
+  margin-bottom: 8px;
+}
+
+.qr-right .desc {
+  font-size: 14px;
+  color: #555;
+  margin-bottom: 10px;
+}
+
+.qr-logo {
+  width: 60px;
+  height: 60px;
+  object-fit: contain;
+  margin-top: 5px;
+  border-radius: 8px;
+}
+
+/* Form Styling */
+.form-container {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  width: 300px;
+}
+
+.form-container input,
+.form-container textarea {
+  padding: 8px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 14px;
+}
+
+textarea {
+  resize: none;
+  height: 60px;
+}
+
+/* Download Button */
+.download-btn {
+  padding: 10px 18px;
+  background-color: #0070f3;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: background 0.3s ease;
+  margin-top: 10px;
+}
+
+.download-btn:hover {
+  background-color: #005bb5;
+}
