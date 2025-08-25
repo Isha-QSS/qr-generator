@@ -65,24 +65,26 @@ export function QRGenerator() {
 
         {/* RIGHT SIDE - BRAND DETAILS */}
         <div className="qr-right">
+          {logo && <img src={logo} alt="Logo" className="qr-logo" />}
           <h2 className="brand">{brandName || "Brand Name"}</h2>
           <p className="desc">{description || "Brand description goes here"}</p>
-          {logo && <img src={logo} alt="Logo" className="qr-logo" />}
         </div>
       </div>
 
       {/* FORM */}
-      <div className="form-container">
+      <div className="form-container ">
         <input
           type="text"
           placeholder="Enter brand name"
           value={brandName}
           onChange={(e) => setBrandName(e.target.value)}
+          maxLength={15}
         />
         <textarea
           placeholder="Enter description"
           value={description}
           onChange={(e) => setDescription(e.target.value)}
+          maxLength={25}
         />
         <input
           type="text"
